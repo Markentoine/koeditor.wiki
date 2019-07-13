@@ -1,17 +1,21 @@
-# PROJET
-Un éditeur de texte collaboratif qui puisse servir de base à d'autres services.
+# PROJECT
+A collaborative text editor that can be used as a basis for other services.
 
-## USAGES 
-* ANONYME: 
-  * création/édition d'un pad/chat
-* UTILISATEUR 
-  * création/édition d'un pad/chat
-  * accès aux pads déjà créés
-  * historique
+## USERS 
+* ANONYMOUS: 
+  * create/edit a pad
+  * chat
+* REGISTERED 
+  * create/edit a pad
+  * chat
+  * list of pads already created
+  * history
 * MANAGER
-  * création/édition d'un pad/chat
+  * create/edit a pad
+  * chat
   * templates
-  * gestion groupes
-  * accès à plusieurs pads en même temps
-  * commentaires
-  * annotations
+  * groups/classes
+  * live access to multi pads
+  * comments
+  * notes
+  * advices
