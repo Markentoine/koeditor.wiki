@@ -127,7 +127,11 @@
         - problem with time: no reliable time. 
         - Time is causality-> so the clock metadata just have to ensure that the time always increase.
 - **CONCLUSION**: 
-    - They reduce CRDT to a collection (set) defined to solve their practical problem.
+    - They reduce CRDT to a computation over a collection (set) specifically defined to solve their practical problem.
+ 8. **CRDTs and the Quest for Distributed Consistency**
+ - **AUTHOR**: Martin Kleppmann
+ - **DATE** : Oct 2018
+ - **LINK**: https://www.youtube.com/watch?v=B5NULPSiOGw&t=2115s
 
 ### DISTRIBUTED SYSTEMS
 1.**Time, Clocks, and the Ordering of Events in a Distributed System**
@@ -136,7 +140,7 @@
 - **LINK**:  [https://amturing.acm.org/p558-lamport.pdf](https://amturing.acm.org/p558-lamport.pdf)
 - **SUMMARY**:
 
-### TO EXPLORE
+###TO EXPLORE
 1.**Presence in Phoenix**
 - **AUTHOR**: Chris McCord
 - **DATE**: 2016
